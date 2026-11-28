@@ -14,7 +14,7 @@ Feel free to explore my projects, contribute, or reach out if you have any quest
 <h3 align="center">Connect with me:</h3>
 <p align="center">
 <a href="https://twitter.com/ahmed_saqr28" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/twitter.svg" alt="ahmed_saqr28" height="30" width="40" /></a>
-<a href="https://www.linkedin.com/in/ahmed-hassan-saqr-785223251/" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/linked-in-alt.svg" alt="https://www.linkedin.com/in/ahmed-hassan-785223251/" height="30" width="40" /></a>
+<a href="https://www.linkedin.com/in/ahmed-hassan-saqr/" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/linked-in-alt.svg" alt="https://www.linkedin.com/in/ahmed-hassan-785223251/" height="30" width="40" /></a>
 <a href="https://kaggle.com/ahmedhassansaqr" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/kaggle.svg" alt="https://www.kaggle.com/ahmedhassansaqr" height="30" width="40" /></a>
 </p>
 
